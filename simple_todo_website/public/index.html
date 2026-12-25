@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="todo-card">
+    <header>
+      <h1>My To-Do List <span>✓</span></h1>
+      <p>Make today productive, one task at a time.</p>
+    </header>
+    <form id="task-form">
+      <input id="task-input" type="text" placeholder="Add a new task..." maxlength="180" required>
+      <button type="submit">Add Task</button>
+    </form>
+    <div class="summary"><span id="task-count">0 tasks</span><span id="completed-count">0 completed</span></div>
+    <ul id="task-list" aria-live="polite"></ul>
+    <p id="empty-message">No tasks yet. Add one above!</p>
+    <footer>Tasks are saved on the server.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
